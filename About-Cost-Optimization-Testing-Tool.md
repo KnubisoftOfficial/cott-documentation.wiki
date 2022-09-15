@@ -279,7 +279,7 @@ This function also makes it easy to view the scenario step at which an error occ
 ### `Consistent and clear tag structure out of the box`
 
 
-COOT has an easy to understand and functional set of tags with a uniform structure, which allows you to quickly master the skills of writing an automated test scenario
+COTT has an easy to understand and functional set of tags with a uniform structure, which allows you to quickly master the skills of writing an automated test scenario
 
 
 ***
@@ -462,7 +462,7 @@ Each service has a flag: `true` & `false`
 
 ### `Reporting Tool`
 
-COOT - has the ability to generate reports both locally and on the server
+COTT - has the ability to generate reports both locally and on the server
 
 Features of reports:
 
@@ -488,7 +488,7 @@ Features of reports:
 
 ### `Unlimited Integrations`
 
-COOT supports a set of integrations out-of-the-box that you can use to configure your project. If you need a certain integration to test your software, it will not be difficult to add and use it in the future.
+COTT supports a set of integrations out-of-the-box that you can use to configure your project. If you need a certain integration to test your software, it will not be difficult to add and use it in the future.
 As you can imagine, we can automate the testing for a given project structure.
 
 ```sh
