@@ -10,7 +10,7 @@
 In this documentation, you will learn about:
 
 * 🆙 [How to quickly install COTT](https://github.com/KnubisoftOfficial/cott-documentation/wiki/About-Cost-Optimization-Testing-Tool#installation "How to quickly install COTT")
-* 👐🏻 [Convenience and ease to use of COTT](https://github.com/Gibiscus/wiki/wiki/Ease-to-use "Convenience and ease to use of COOT")
+* 👐🏻 [Convenience and ease to use of COTT](https://github.com/KnubisoftOfficial/cott-documentation/wiki/Ease-to-use "Convenience and ease to use of COOT")
 
 * 🎯 [Features COTT](https://github.com/Gibiscus/wiki/wiki/Features "Features")
 * 📁 [How to write your first test script](https://github.com/Gibiscus/wiki/wiki/Getting-Started "Get started")
