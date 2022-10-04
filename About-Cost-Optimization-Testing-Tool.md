@@ -84,11 +84,11 @@ docker build . -t {image-name}
 
 1. Click on Add Configuration...
 
-![add_configuration.png](https://github.com/KnubisoftOfficial/cost-optimization-testing-tool/blob/master/docs/images/add_configuration.png)
+![add_configuration.png](https://github.com/KnubisoftOfficial/cott-documentation/blob/master/add_configuration.png)
 
 2. Click on Add new, then select Application
 
-![add_new_application.png](https://github.com/KnubisoftOfficial/cost-optimization-testing-tool/blob/master/docs/images/add_new_application.png)
+![add_new_application.png](https://github.com/KnubisoftOfficial/cott-documentation/blob/master/add_new_application.png)
 
 3. Enter the settings as in the screenshot, input your own values for
    
@@ -98,19 +98,19 @@ docker build . -t {image-name}
 
    {your-working-directory} (usually this is the root of the project, should already be set by default)
 
-![settings.png](https://github.com/KnubisoftOfficial/cost-optimization-testing-tool/blob/master/docs/images/settings.png)
+![settings.png](https://github.com/KnubisoftOfficial/cott-documentation/blob/master/settings.png)
 
 4. Сlick Apply + OK
 
 5. Run the COTT
 
-![run.png](https://github.com/KnubisoftOfficial/cost-optimization-testing-tool/blob/master/docs/images/run.png)
+![run.png](https://github.com/KnubisoftOfficial/cott-documentation/blob/master/run.png)
 
 - Opportunity 2:
 
 1. Open src/test/java/com/knubisoft/cott/runner/TestRunner.java, right-click on launch icon then click on Modify Run Configuration
 
-![test_runner.png](https://github.com/KnubisoftOfficial/cost-optimization-testing-tool/blob/master/docs/images/test_runner.png)
+![test_runner.png](https://github.com/KnubisoftOfficial/cott-documentation/blob/master/test_runner.png)
 
 2. Repeat steps 3 to 5 from the first opportunity.
 
